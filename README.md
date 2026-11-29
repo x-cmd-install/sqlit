@@ -36,7 +36,7 @@ Total: **104,851** lines of code across **779** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,007 · **Forks**: 185 · **Open issues**: 147 · **Contributors**: 41
+- **Stars**: 5,010 · **Forks**: 185 · **Open issues**: 147 · **Contributors**: 41
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **104,851** lines of code across **779** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 5 | 5 | 0 | 6 | 0 |
-| last60d | 2026-09-29 | 2 | 8 | 5 | 2 | 6 | 0 |
-| 90d | 2026-08-30 | 3 | 15 | 12 | 9 | 7 | 0 |
-| last180d | 2026-06-01 | 9 | 54 | 17 | 31 | 8 | 0 |
-| 360d | 2025-12-03 | 65 | 155 | 19 | 137 | 10 | 0 |
-| last720d | 2024-12-08 | 65 | 155 | 19 | 137 | 10 | 607 |
+| 30d | 2026-10-30 | 1 | 5 | 5 | 0 | 6 | 9 |
+| last60d | 2026-09-30 | 2 | 8 | 5 | 2 | 6 | 13 |
+| 90d | 2026-08-31 | 3 | 15 | 12 | 9 | 7 | 18 |
+| last180d | 2026-06-02 | 9 | 54 | 17 | 31 | 8 | 88 |
+| 360d | 2025-12-04 | 65 | 155 | 19 | 137 | 10 | 470 |
+| last720d | 2024-12-09 | 65 | 155 | 19 | 137 | 10 | 607 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for sqlit lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:26:14Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:04:28Z._
