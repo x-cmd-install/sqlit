@@ -36,22 +36,22 @@ Total: **104,851** lines of code across **779** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,011 · **Forks**: 185 · **Open issues**: 147 · **Contributors**: 41
+- **Stars**: 5,015 · **Forks**: 186 · **Open issues**: 147 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 155 · **Open PRs**: 19 · **Closed issues**: 138 · **Open issues**: 9 · **Commits**: 607
+- **Releases**: 65 · **Merged PRs**: 155 · **Open PRs**: 21 · **Closed issues**: 138 · **Open issues**: 9 · **Commits**: 607
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 5 | 5 | 1 | 5 | 9 |
-| last60d | 2026-10-01 | 2 | 8 | 5 | 3 | 5 | 13 |
-| 90d | 2026-09-01 | 3 | 14 | 12 | 8 | 6 | 18 |
-| last180d | 2026-06-03 | 9 | 52 | 17 | 32 | 7 | 88 |
-| 360d | 2025-12-05 | 65 | 155 | 19 | 138 | 9 | 470 |
-| last720d | 2024-12-10 | 65 | 155 | 19 | 138 | 9 | 607 |
+| 30d | 2026-11-01 | 1 | 5 | 7 | 1 | 5 | 9 |
+| last60d | 2026-10-02 | 2 | 8 | 7 | 3 | 5 | 13 |
+| 90d | 2026-09-02 | 3 | 13 | 14 | 7 | 6 | 18 |
+| last180d | 2026-06-04 | 8 | 50 | 19 | 32 | 7 | 88 |
+| 360d | 2025-12-06 | 65 | 155 | 21 | 138 | 9 | 470 |
+| last720d | 2024-12-11 | 65 | 155 | 21 | 138 | 9 | 607 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for sqlit lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:21:52Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:23:42Z._
