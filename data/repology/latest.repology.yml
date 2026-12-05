@@ -2,8 +2,8 @@
   srcname: sqlit
   binname: sqlit
   visiblename: sqlit
-  version: 1.6.5
-  origversion: 1.6.5-1
+  version: 1.7.0
+  origversion: 1.7.0-1
   status: unique
   summary: The lazygit of SQL databases - a lightweight TUI for SQL Server, PostgreSQL, MySQL, SQLite, and more
   maintainers:
