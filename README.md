@@ -46,12 +46,12 @@ Total: **104,851** lines of code across **779** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 5 | 4 | 1 | 3 | 9 |
-| last60d | 2026-10-15 | 2 | 8 | 8 | 1 | 7 | 12 |
-| 90d | 2026-09-15 | 2 | 10 | 11 | 5 | 8 | 15 |
-| last180d | 2026-06-17 | 8 | 50 | 20 | 29 | 8 | 88 |
-| 360d | 2025-12-19 | 50 | 149 | 22 | 129 | 11 | 338 |
-| last720d | 2024-12-24 | 65 | 155 | 22 | 138 | 11 | 607 |
+| 30d | 2026-11-15 | 1 | 5 | 4 | 1 | 3 | 9 |
+| last60d | 2026-10-16 | 2 | 8 | 8 | 1 | 7 | 12 |
+| 90d | 2026-09-16 | 2 | 10 | 10 | 5 | 8 | 15 |
+| last180d | 2026-06-18 | 8 | 50 | 20 | 29 | 8 | 88 |
+| 360d | 2025-12-20 | 49 | 147 | 22 | 125 | 11 | 338 |
+| last720d | 2024-12-25 | 65 | 155 | 22 | 138 | 11 | 607 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for sqlit lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:33:49Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:50:23Z._
